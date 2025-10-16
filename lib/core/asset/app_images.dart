@@ -1,0 +1,49 @@
+class AppAssets {
+  static const String basePath = 'assets/';
+
+  static const String bgImage = '${basePath}images/bg_image.jpg';
+  static const String appBarIcon = '${basePath}svg/Frame 1410104002.svg';
+  static const String cardBg = '${basePath}images/card_bg.png';
+  static const String heart = '${basePath}images/heart.png';
+  static const String hideMask = '${basePath}images/hide_mask.png';
+  static const String sboard = '${basePath}images/sboard.png';
+  static const String card2bg = '${basePath}images/card2bg.png';
+  static const String cardBG2 = '${basePath}images/cardBG2.png';
+  static const String page2bgimage = '${basePath}images/page_2_bg_image.png';
+  static const String playerImage1 = '${basePath}images/player_image_1.png';
+  static const String playerImage2 = '${basePath}images/player_image_2.png';
+  static const String ludo = '${basePath}images/ludo.png';
+  static const String loadingImage = '${basePath}images/loading_image.png';
+  static const String loadingImage2 = '${basePath}images/Group.png';
+  static const String solarImage = '${basePath}images/solarImage.png';
+  static const String insideLoading = '${basePath}images/insideLoading.png';
+  static const String diceImageg = '${basePath}images/diceImage.png';
+  static const String vS = '${basePath}images/VS.png';
+  static const String screen = '${basePath}images/Screen.png';
+  static const String coin = '${basePath}svg/coin.svg';
+  static const String clock = '${basePath}svg/clock.svg';
+  static const String scroe = '${basePath}svg/scroe.svg';
+  static const String rectangleHideMask =
+      '${basePath}images/RectangleHideMask.png';
+  static const String qustion = '${basePath}svg/qustion.svg';
+  static const String backTail = '${basePath}images/backTail.png';
+  static const String playerDice = '${basePath}svg/player_dice.svg';
+  static const String user = '${basePath}svg/user.svg';
+  static const String s = '${basePath}svg/s.svg';
+  static const String userPic = '${basePath}images/user.png';
+  static const String mainBoard = '${basePath}images/mainBoard.png';
+  static const String sPic = '${basePath}images/s.png';
+  static const String userPic2 = '${basePath}images/userPic2.';
+  static const String rectangle = '${basePath}svg/Rectangle.svg';
+  static const String rectangle1 = '${basePath}svg/Rectangle-1.svg';
+  static const String rectangle2 = '${basePath}svg/Rectangle-2.svg';
+  static const String rectangle3 = '${basePath}svg/Rectangle-3.svg';
+  static const String rectangle4 = '${basePath}svg/Rectangle-4.svg';
+  static const String rectangle5 = '${basePath}svg/Rectangle-5.svg';
+  static const String rectanglePic = '${basePath}images/Rectangle.png';
+  static const String rectangle1Pic = '${basePath}images/Rectangle-1.png';
+  static const String rectangle2Pic = '${basePath}images/Rectangle-2.png';
+  static const String rectangle3Pic = '${basePath}images/Rectangle-3.png';
+  static const String rectangle4Pic = '${basePath}images/Rectangle-4.png';
+  static const String rectangle5Pic = '${basePath}images/Rectangle-5.png';
+}
