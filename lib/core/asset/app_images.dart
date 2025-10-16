@@ -22,7 +22,7 @@ class AppAssets {
   static const String screen = '${basePath}images/Screen.png';
   static const String coin = '${basePath}svg/coin.svg';
   static const String clock = '${basePath}svg/clock.svg';
-  static const String scroe = '${basePath}svg/scroe.svg';
+  static const String score = '${basePath}svg/scroe.svg';
   static const String rectangleHideMask =
       '${basePath}images/RectangleHideMask.png';
   static const String qustion = '${basePath}svg/qustion.svg';

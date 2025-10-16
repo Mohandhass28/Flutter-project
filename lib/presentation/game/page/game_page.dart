@@ -108,7 +108,7 @@ class CustomAppBar extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           const SizedBox.shrink(),
-          SvgPicture.asset(AppAssets.scroe),
+          SvgPicture.asset(AppAssets.score),
           SvgPicture.asset(AppAssets.qustion),
         ],
       ),
