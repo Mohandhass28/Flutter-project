@@ -17,7 +17,7 @@ class HomePage extends StatelessWidget {
         decoration: BoxDecoration(
           color: AppColor.appBlack,
         ),
-        child: OverLayBackHroundIamge(
+        child: OverLayBackGroundIamge(
           content: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -25,7 +25,6 @@ class HomePage extends StatelessWidget {
               DesignCard(
                 boardImage: AppAssets.sboard,
 
-                // cardbgImage: AppAssets.cardBg,
                 topText: ShaderMask(
                   shaderCallback: (bounds) => const LinearGradient(
                     colors: [
@@ -113,8 +112,8 @@ class HomePage extends StatelessWidget {
   }
 }
 
-class OverLayBackHroundIamge extends StatelessWidget {
-  const OverLayBackHroundIamge({
+class OverLayBackGroundIamge extends StatelessWidget {
+  const OverLayBackGroundIamge({
     super.key,
     required this.content,
   });
@@ -215,7 +214,6 @@ class DesignCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      // height: MediaQuery.of(context).size.height * .34,
       clipBehavior: Clip.none,
       margin: EdgeInsets.symmetric(horizontal: 3),
 
@@ -234,71 +232,6 @@ class DesignCard extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          // if (cardbgImage != null)
-          //   Image.asset(
-          //     cardbgImage!,
-          //     fit: BoxFit.fill,
-          //     width: MediaQuery.of(context).size.width * 1,
-          //     height: MediaQuery.of(context).size.height * .34,
-          //   ),
-          // Positioned(
-          //   bottom: -40,
-          //   child: Image.asset(
-          //     AppAssets.rectangleHideMask,
-          //     fit: BoxFit.fill,
-          //     width: MediaQuery.of(context).size.width,
-          //   ),
-          // ),
-          // Positioned(
-          //   left: 0,
-          //   top: 10,
-          //   bottom: 60,
-          //   child: Image.asset(
-          //     AppAssets.hideMask,
-          //     width: MediaQuery.of(context).size.width * .5,
-          //     // height: MediaQuery.of(context).size.height * .6,
-          //     fit: BoxFit.fill,
-          //   ),
-          // ),
-          // Positioned.fill(
-          //   right: 40,
-          //   child: Image.asset(
-          //     AppAssets.hideMask,
-          //   ),
-          // ),
-          // Positioned.fill(
-          //   left: 270,
-          //   top: -20,
-          //   child: Image.asset(
-          //     AppAssets.hideMask,
-          //     height: 20,
-          //     fit: BoxFit.fill,
-          //   ),
-          // ),
-          // Positioned.fill(
-          //   left: 70,
-          //   top: 10,
-          //   child: Image.asset(
-          //     AppAssets.hideMask,
-          //     height: 20,
-          //     fit: BoxFit.fill,
-          //   ),
-          // ),
-          // Positioned.fill(
-          //   left: -10,
-          //   top: 200,
-          //   child: Image.asset(
-          //     AppAssets.rectangleHideMask,
-          //     height: 20,
-          //     fit: BoxFit.fill,
-          //   ),
-          // ),
-          // Positioned(
-          //   top: 0,
-          //   left: 0,
-          //   right: 0,
-          //   child:
-          // ),
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -307,7 +240,6 @@ class DesignCard extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Container(
-                    // margin: EdgeInsets.only(left: 20),
                     constraints: BoxConstraints(maxWidth: 140),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.center,
@@ -341,25 +273,6 @@ class DesignCard extends StatelessWidget {
               ),
             ],
           ),
-          // Positioned(
-          //   bottom: 65,
-          //   left: 20,
-          //   child: Column(
-          //     children: [
-          //       SizedBox(
-          //         width: MediaQuery.of(context).size.width * .8,
-          //         child: Text(
-          //           "Win the match to unlock 1:1 audio call at 50% OFF!",
-          //           style: TextStyle(
-          //             color: Color.fromRGBO(74, 251, 94, 1),
-          //             fontSize: 16,
-          //           ),
-          //           textAlign: TextAlign.justify,
-          //         ),
-          //       ),
-          //     ],
-          //   ),
-          // ),
           _bottomBar(context, colorList),
         ],
       ),
@@ -368,8 +281,6 @@ class DesignCard extends StatelessWidget {
 
   _bottomBar(BuildContext context, List<Color> colorList) {
     return Container(
-      // width: MediaQuery.of(context).size.width * .941,
-      // height: 70,
       padding: EdgeInsets.symmetric(horizontal: 10, vertical: 10),
       decoration: BoxDecoration(
         gradient: LinearGradient(
